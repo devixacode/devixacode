@@ -1,7 +1,7 @@
 # Hi, I'm Salman Malik 
 ### Full Stack Developer · AI Website Developer · AI Mobile Developer
 
-I build fast, scalable **React, Next.js, Node.js**, and **AI-powered websites & mobile applications** for startups and global clients remotely (5+ years experience, Bahawalpur, Pakistan).
+I build fast, scalable **React, Next.js, Node.js**, and **AI-powered websites & mobile applications** for startups and global clients remotely ( Bahawalpur, Pakistan).
 
 🌐 **Official Portfolio:** https://salmanmalik.vercel.app/  
 💼 **Upwork:** https://www.upwork.com/freelancers/~01a3c0e9fa52c5d7ce  
